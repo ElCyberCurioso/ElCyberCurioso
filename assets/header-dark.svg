@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Sebastian Adrian Crăciun (ElCyberCurioso). Seguridad ofensiva y desarrollo. Hack the planet, but patch your conscience.">
+  <style>
+    text { font-family: "Segoe UI", -apple-system, "Noto Sans", Helvetica, Arial, sans-serif; }
+    .alias { font-size: 62px; font-weight: 700; letter-spacing: -1.5px; fill: #f2f3f5; }
+    .nombre { font-size: 28px; fill: #a3abb8; }
+    .rol { font-size: 28px; font-weight: 600; fill: #ff6b8b; }
+    .off, .hex, .asc { font-family: ui-monospace, "Cascadia Mono", Consolas, "SF Mono", Menlo, monospace; font-size: 19px; }
+    .off, .hex { fill: #7d8694; }
+    .asc { fill: #97cc70; }
+    .hex { animation: leer-hex 8.73s linear infinite; }
+    .asc { animation: leer-asc 8.73s linear infinite; }
+    @keyframes leer-hex { 1%, 5% { fill: #ff6b8b; } 10%, 100% { fill: #7d8694; } }
+    @keyframes leer-asc { 1%, 5% { fill: #ff6b8b; } 10%, 100% { fill: #97cc70; } }
+    @media (prefers-reduced-motion: reduce) { .hex, .asc { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="1198" height="298" rx="12" fill="#16181d" stroke="#2f343d" stroke-width="2"/>
+  <text class="alias" x="52" y="140">ElCyberCurioso</text>
+  <text class="nombre" x="55" y="186">Sebastian Adrian Crăciun</text>
+  <text class="rol" x="55" y="226">Seguridad ofensiva y desarrollo</text>
+  <text class="off" x="680" y="78.5">00000000</text>
+  <text class="hex" style="animation-delay:0.00s" x="786" y="78.5">48</text>
+  <text class="asc" style="animation-delay:0.00s" x="1046" y="78.5">H</text>
+  <text class="hex" style="animation-delay:0.11s" x="817" y="78.5">61</text>
+  <text class="asc" style="animation-delay:0.11s" x="1059" y="78.5">a</text>
+  <text class="hex" style="animation-delay:0.22s" x="848" y="78.5">63</text>
+  <text class="asc" style="animation-delay:0.22s" x="1072" y="78.5">c</text>
+  <text class="hex" style="animation-delay:0.33s" x="879" y="78.5">6b</text>
+  <text class="asc" style="animation-delay:0.33s" x="1085" y="78.5">k</text>
+  <text class="hex" style="animation-delay:0.44s" x="910" y="78.5">20</text>
+  <text class="hex" style="animation-delay:0.55s" x="941" y="78.5">74</text>
+  <text class="asc" style="animation-delay:0.55s" x="1111" y="78.5">t</text>
+  <text class="hex" style="animation-delay:0.66s" x="972" y="78.5">68</text>
+  <text class="asc" style="animation-delay:0.66s" x="1124" y="78.5">h</text>
+  <text class="hex" style="animation-delay:0.77s" x="1003" y="78.5">65</text>
+  <text class="asc" style="animation-delay:0.77s" x="1137" y="78.5">e</text>
+  <text class="off" x="680" y="109.5">00000008</text>
+  <text class="hex" style="animation-delay:0.88s" x="786" y="109.5">20</text>
+  <text class="hex" style="animation-delay:0.99s" x="817" y="109.5">70</text>
+  <text class="asc" style="animation-delay:0.99s" x="1059" y="109.5">p</text>
+  <text class="hex" style="animation-delay:1.10s" x="848" y="109.5">6c</text>
+  <text class="asc" style="animation-delay:1.10s" x="1072" y="109.5">l</text>
+  <text class="hex" style="animation-delay:1.21s" x="879" y="109.5">61</text>
+  <text class="asc" style="animation-delay:1.21s" x="1085" y="109.5">a</text>
+  <text class="hex" style="animation-delay:1.32s" x="910" y="109.5">6e</text>
+  <text class="asc" style="animation-delay:1.32s" x="1098" y="109.5">n</text>
+  <text class="hex" style="animation-delay:1.43s" x="941" y="109.5">65</text>
+  <text class="asc" style="animation-delay:1.43s" x="1111" y="109.5">e</text>
+  <text class="hex" style="animation-delay:1.54s" x="972" y="109.5">74</text>
+  <text class="asc" style="animation-delay:1.54s" x="1124" y="109.5">t</text>
+  <text class="hex" style="animation-delay:1.65s" x="1003" y="109.5">2c</text>
+  <text class="asc" style="animation-delay:1.65s" x="1137" y="109.5">,</text>
+  <text class="off" x="680" y="140.5">00000010</text>
+  <text class="hex" style="animation-delay:1.76s" x="786" y="140.5">20</text>
+  <text class="hex" style="animation-delay:1.87s" x="817" y="140.5">62</text>
+  <text class="asc" style="animation-delay:1.87s" x="1059" y="140.5">b</text>
+  <text class="hex" style="animation-delay:1.98s" x="848" y="140.5">75</text>
+  <text class="asc" style="animation-delay:1.98s" x="1072" y="140.5">u</text>
+  <text class="hex" style="animation-delay:2.09s" x="879" y="140.5">74</text>
+  <text class="asc" style="animation-delay:2.09s" x="1085" y="140.5">t</text>
+  <text class="hex" style="animation-delay:2.20s" x="910" y="140.5">20</text>
+  <text class="hex" style="animation-delay:2.31s" x="941" y="140.5">70</text>
+  <text class="asc" style="animation-delay:2.31s" x="1111" y="140.5">p</text>
+  <text class="hex" style="animation-delay:2.42s" x="972" y="140.5">61</text>
+  <text class="asc" style="animation-delay:2.42s" x="1124" y="140.5">a</text>
+  <text class="hex" style="animation-delay:2.53s" x="1003" y="140.5">74</text>
+  <text class="asc" style="animation-delay:2.53s" x="1137" y="140.5">t</text>
+  <text class="off" x="680" y="171.5">00000018</text>
+  <text class="hex" style="animation-delay:2.64s" x="786" y="171.5">63</text>
+  <text class="asc" style="animation-delay:2.64s" x="1046" y="171.5">c</text>
+  <text class="hex" style="animation-delay:2.75s" x="817" y="171.5">68</text>
+  <text class="asc" style="animation-delay:2.75s" x="1059" y="171.5">h</text>
+  <text class="hex" style="animation-delay:2.86s" x="848" y="171.5">20</text>
+  <text class="hex" style="animation-delay:2.97s" x="879" y="171.5">79</text>
+  <text class="asc" style="animation-delay:2.97s" x="1085" y="171.5">y</text>
+  <text class="hex" style="animation-delay:3.08s" x="910" y="171.5">6f</text>
+  <text class="asc" style="animation-delay:3.08s" x="1098" y="171.5">o</text>
+  <text class="hex" style="animation-delay:3.19s" x="941" y="171.5">75</text>
+  <text class="asc" style="animation-delay:3.19s" x="1111" y="171.5">u</text>
+  <text class="hex" style="animation-delay:3.30s" x="972" y="171.5">72</text>
+  <text class="asc" style="animation-delay:3.30s" x="1124" y="171.5">r</text>
+  <text class="hex" style="animation-delay:3.41s" x="1003" y="171.5">20</text>
+  <text class="off" x="680" y="202.5">00000020</text>
+  <text class="hex" style="animation-delay:3.52s" x="786" y="202.5">63</text>
+  <text class="asc" style="animation-delay:3.52s" x="1046" y="202.5">c</text>
+  <text class="hex" style="animation-delay:3.63s" x="817" y="202.5">6f</text>
+  <text class="asc" style="animation-delay:3.63s" x="1059" y="202.5">o</text>
+  <text class="hex" style="animation-delay:3.74s" x="848" y="202.5">6e</text>
+  <text class="asc" style="animation-delay:3.74s" x="1072" y="202.5">n</text>
+  <text class="hex" style="animation-delay:3.85s" x="879" y="202.5">73</text>
+  <text class="asc" style="animation-delay:3.85s" x="1085" y="202.5">s</text>
+  <text class="hex" style="animation-delay:3.96s" x="910" y="202.5">63</text>
+  <text class="asc" style="animation-delay:3.96s" x="1098" y="202.5">c</text>
+  <text class="hex" style="animation-delay:4.07s" x="941" y="202.5">69</text>
+  <text class="asc" style="animation-delay:4.07s" x="1111" y="202.5">i</text>
+  <text class="hex" style="animation-delay:4.18s" x="972" y="202.5">65</text>
+  <text class="asc" style="animation-delay:4.18s" x="1124" y="202.5">e</text>
+  <text class="hex" style="animation-delay:4.29s" x="1003" y="202.5">6e</text>
+  <text class="asc" style="animation-delay:4.29s" x="1137" y="202.5">n</text>
+  <text class="off" x="680" y="233.5">00000028</text>
+  <text class="hex" style="animation-delay:4.40s" x="786" y="233.5">63</text>
+  <text class="asc" style="animation-delay:4.40s" x="1046" y="233.5">c</text>
+  <text class="hex" style="animation-delay:4.51s" x="817" y="233.5">65</text>
+  <text class="asc" style="animation-delay:4.51s" x="1059" y="233.5">e</text>
+  <text class="hex" style="animation-delay:4.62s" x="848" y="233.5">2e</text>
+  <text class="asc" style="animation-delay:4.62s" x="1072" y="233.5">.</text>
+</svg>
